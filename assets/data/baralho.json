@@ -1,0 +1,392 @@
+[
+  {
+    "nome": "O Louco",
+    "significado": "Representa novos começos, espontaneidade, liberdade e confiança no desconhecido. Indica coragem para seguir em frente sem medo.",
+    "imagem": "assets/tarot/Fool.jpg"
+  },
+  {
+    "nome": "O Mago",
+    "significado": "Simboliza poder pessoal, iniciativa, criatividade e manifestação dos desejos. É o momento de agir e transformar ideias em realidade.",
+    "imagem": "assets/tarot/Magician.jpg"
+  },
+  {
+    "nome": "A Sacerdotisa",
+    "significado": "Intuição, mistério, sabedoria interior e conexão com o inconsciente. Indica a importância de ouvir a voz interior.",
+    "imagem": "assets/tarot/Highpriestess.jpg"
+  },
+  {
+    "nome": "A Imperatriz",
+    "significado": "Fertilidade, abundância, nutrição e criatividade. Representa o cuidado, o crescimento e o conforto.",
+    "imagem": "assets/tarot/Empress.jpg"
+  },
+  {
+    "nome": "O Imperador",
+    "significado": "Autoridade, estrutura, estabilidade e liderança. Indica controle, disciplina e proteção.",
+    "imagem": "assets/tarot/Emperor.jpg"
+  },
+  {
+    "nome": "O Hierofante",
+    "significado": "Tradição, espiritualidade, ensino e conformidade. Representa valores, crenças e orientação espiritual.",
+    "imagem": "assets/tarot/Hierophant.jpg"
+  },
+  {
+    "nome": "Os Enamorados",
+    "significado": "Amor, união, escolhas e harmonia. Indica decisões importantes e relacionamentos significativos.",
+    "imagem": "assets/tarot/Lovers.jpg"
+  },
+  {
+    "nome": "O Carro",
+    "significado": "Determinação, vitória, controle e progresso. Representa superação de obstáculos e conquista de objetivos.",
+    "imagem": "assets/tarot/Chariot.jpg"
+  },
+  {
+    "nome": "A Força",
+    "significado": "Coragem, domínio das emoções, paciência e compaixão. Indica força interior e equilíbrio.",
+    "imagem": "assets/tarot/Strength.jpg"
+  },
+  {
+    "nome": "O Eremita",
+    "significado": "Busca interior, introspecção, sabedoria e solitude. Representa reflexão e autoconhecimento.",
+    "imagem": "assets/tarot/Hermit.jpg"
+  },
+  {
+    "nome": "A Roda da Fortuna",
+    "significado": "Mudanças, ciclos, destino e sorte. Indica oportunidades e reviravoltas inesperadas.",
+    "imagem": "assets/tarot/Wheeloffortune.jpg"
+  },
+  {
+    "nome": "A Justiça",
+    "significado": "Equilíbrio, verdade, justiça e responsabilidade. Representa decisões justas e consequências dos atos.",
+    "imagem": "assets/tarot/Justice.jpg"
+  },
+  {
+    "nome": "O Enforcado",
+    "significado": "Sacrifício, pausa, nova perspectiva e rendição. Indica necessidade de reflexão e mudança de visão.",
+    "imagem": "assets/tarot/Hangedman.jpg"
+  },
+  {
+    "nome": "A Morte",
+    "significado": "Transformação, encerramentos, renascimentos e mudanças profundas. Representa o fim de ciclos e novos começos.",
+    "imagem": "assets/tarot/Death.jpg"
+  },
+  {
+    "nome": "A Temperança",
+    "significado": "Equilíbrio, moderação, harmonia e paciência. Indica integração e adaptação.",
+    "imagem": "assets/tarot/Temperance.jpg"
+  },
+  {
+    "nome": "O Diabo",
+    "significado": "Vícios, limitações, desejos e materialismo. Representa tentações e aprisionamentos.",
+    "imagem": "assets/tarot/Devil.jpg"
+  },
+  {
+    "nome": "A Torre",
+    "significado": "Ruptura, revelações, mudanças súbitas e libertação. Indica destruição de estruturas antigas.",
+    "imagem": "assets/tarot/Tower.jpg"
+  },
+  {
+    "nome": "A Estrela",
+    "significado": "Esperança, inspiração, cura e fé. Representa renovação e otimismo.",
+    "imagem": "assets/tarot/Star.jpg"
+  },
+  {
+    "nome": "A Lua",
+    "significado": "Ilusões, emoções profundas, intuição e o inconsciente. Indica confusão e necessidade de clareza.",
+    "imagem": "assets/tarot/Moon.jpg"
+  },
+  {
+    "nome": "O Sol",
+    "significado": "Alegria, sucesso, clareza, vitalidade e calor. Representa felicidade e realização.",
+    "imagem": "assets/tarot/Sun.jpg"
+  },
+  {
+    "nome": "O Julgamento",
+    "significado": "Renovação, avaliação, despertar e redenção. Indica decisões importantes e novos começos.",
+    "imagem": "assets/tarot/Judgement.jpg"
+  },
+  {
+    "nome": "O Mundo",
+    "significado": "Conclusão, realização, plenitude e celebração. Representa o fim de um ciclo e sucesso.",
+    "imagem": "assets/tarot/World.jpg"
+  },
+  {
+    "nome": "Ás de Paus",
+    "significado": "Novo começo, inspiração, energia e entusiasmo. Representa oportunidades e iniciativa.",
+    "imagem": "assets/tarot/Wands01.jpg"
+  },
+  {
+    "nome": "Dois de Paus",
+    "significado": "Planejamento, visão, escolhas e progresso. Indica preparação para o futuro.",
+    "imagem": "assets/tarot/Wands02.jpg"
+  },
+  {
+    "nome": "Três de Paus",
+    "significado": "Expansão, exploração, crescimento e confiança. Representa avanço e expectativas positivas.",
+    "imagem": "assets/tarot/Wands03.jpg"
+  },
+  {
+    "nome": "Quatro de Paus",
+    "significado": "Celebração, estabilidade, harmonia e conquistas. Indica momentos felizes e realizações.",
+    "imagem": "assets/tarot/Wands04.jpg"
+  },
+  {
+    "nome": "Cinco de Paus",
+    "significado": "Conflitos, competição, desafios e discordâncias. Representa disputas e necessidade de superação.",
+    "imagem": "assets/tarot/Wands05.jpg"
+  },
+  {
+    "nome": "Seis de Paus",
+    "significado": "Vitória, reconhecimento, sucesso e autoestima. Indica conquistas e valorização.",
+    "imagem": "assets/tarot/Wands06.jpg"
+  },
+  {
+    "nome": "Sete de Paus",
+    "significado": "Defesa, coragem, resistência e persistência. Representa luta por seus ideais.",
+    "imagem": "assets/tarot/Wands07.jpg"
+  },
+  {
+    "nome": "Oito de Paus",
+    "significado": "Rapidez, movimento, progresso e ação. Indica acontecimentos rápidos e comunicação.",
+    "imagem": "assets/tarot/Wands08.jpg"
+  },
+  {
+    "nome": "Nove de Paus",
+    "significado": "Resiliência, cautela, perseverança e proteção. Representa superação de dificuldades.",
+    "imagem": "assets/tarot/Wands09.jpg"
+  },
+  {
+    "nome": "Dez de Paus",
+    "significado": "Sobrecarga, responsabilidades, esforço e pressão. Indica necessidade de aliviar o peso.",
+    "imagem": "assets/tarot/Wands10.jpg"
+  },
+  {
+    "nome": "Pajem de Paus",
+    "significado": "Novas ideias, entusiasmo, curiosidade e aventura. Representa início de projetos.",
+    "imagem": "assets/tarot/Wands11.jpg"
+  },
+  {
+    "nome": "Cavaleiro de Paus",
+    "significado": "Ação, paixão, impulsividade e movimento. Indica coragem para seguir em frente.",
+    "imagem": "assets/tarot/Wands12.jpg"
+  },
+  {
+    "nome": "Rainha de Paus",
+    "significado": "Confiança, independência, criatividade e liderança. Representa energia positiva e carisma.",
+    "imagem": "assets/tarot/Wands13.jpg"
+  },
+  {
+    "nome": "Rei de Paus",
+    "significado": "Visão, liderança, inspiração e determinação. Indica capacidade de motivar e guiar.",
+    "imagem": "assets/tarot/Wands14.jpg"
+  },
+  {
+    "nome": "Ás de Copas",
+    "significado": "Novo amor, emoções, intuição e espiritualidade. Representa oportunidades afetivas.",
+    "imagem": "assets/tarot/Cups01.jpg"
+  },
+  {
+    "nome": "Dois de Copas",
+    "significado": "Parceria, união, harmonia e atração. Indica relacionamentos equilibrados.",
+    "imagem": "assets/tarot/Cups02.jpg"
+  },
+  {
+    "nome": "Três de Copas",
+    "significado": "Celebração, amizade, alegria e comunhão. Representa encontros felizes.",
+    "imagem": "assets/tarot/Cups03.jpg"
+  },
+  {
+    "nome": "Quatro de Copas",
+    "significado": "Insatisfação, apatia, reflexão e oportunidades não percebidas. Indica necessidade de olhar ao redor.",
+    "imagem": "assets/tarot/Cups04.jpg"
+  },
+  {
+    "nome": "Cinco de Copas",
+    "significado": "Perda, tristeza, arrependimento e superação. Representa desapontamentos e aprendizado.",
+    "imagem": "assets/tarot/Cups05.jpg"
+  },
+  {
+    "nome": "Seis de Copas",
+    "significado": "Nostalgia, memórias, infância e reencontros. Indica retorno ao passado.",
+    "imagem": "assets/tarot/Cups06.jpg"
+  },
+  {
+    "nome": "Sete de Copas",
+    "significado": "Ilusões, escolhas, sonhos e confusão. Representa múltiplas opções e indecisão.",
+    "imagem": "assets/tarot/Cups07.jpg"
+  },
+  {
+    "nome": "Oito de Copas",
+    "significado": "Desapego, busca, mudança e abandono. Indica necessidade de seguir em frente.",
+    "imagem": "assets/tarot/Cups08.jpg"
+  },
+  {
+    "nome": "Nove de Copas",
+    "significado": "Satisfação, realização, prazer e gratidão. Representa desejos realizados.",
+    "imagem": "assets/tarot/Cups09.jpg"
+  },
+  {
+    "nome": "Dez de Copas",
+    "significado": "Felicidade, harmonia, família e plenitude emocional. Indica realização afetiva.",
+    "imagem": "assets/tarot/Cups10.jpg"
+  },
+  {
+    "nome": "Pajem de Copas",
+    "significado": "Novas emoções, criatividade, sensibilidade e mensagens. Representa início de sentimentos.",
+    "imagem": "assets/tarot/Cups11.jpg"
+  },
+  {
+    "nome": "Cavaleiro de Copas",
+    "significado": "Romantismo, idealismo, propostas e movimento emocional. Indica busca por amor.",
+    "imagem": "assets/tarot/Cups12.jpg"
+  },
+  {
+    "nome": "Rainha de Copas",
+    "significado": "Compreensão, empatia, intuição e cuidado. Representa apoio emocional.",
+    "imagem": "assets/tarot/Cups13.jpg"
+  },
+  {
+    "nome": "Rei de Copas",
+    "significado": "Equilíbrio emocional, sabedoria, generosidade e liderança afetiva. Indica maturidade nos sentimentos.",
+    "imagem": "assets/tarot/Cups14.jpg"
+  },
+  {
+    "nome": "Ás de Espadas",
+    "significado": "Clareza, verdade, novos começos e justiça. Representa ideias e decisões.",
+    "imagem": "assets/tarot/Swords01.jpg"
+  },
+  {
+    "nome": "Dois de Espadas",
+    "significado": "Indecisão, bloqueio, escolhas difíceis e equilíbrio mental. Indica necessidade de ponderação.",
+    "imagem": "assets/tarot/Swords02.jpg"
+  },
+  {
+    "nome": "Três de Espadas",
+    "significado": "Dor, separação, tristeza e decepção. Representa sofrimento emocional.",
+    "imagem": "assets/tarot/Swords03.jpg"
+  },
+  {
+    "nome": "Quatro de Espadas",
+    "significado": "Descanso, recuperação, pausa e reflexão. Indica necessidade de repouso.",
+    "imagem": "assets/tarot/Swords04.jpg"
+  },
+  {
+    "nome": "Cinco de Espadas",
+    "significado": "Conflito, derrota, desonestidade e tensão. Representa discussões e perdas.",
+    "imagem": "assets/tarot/Swords05.jpg"
+  },
+  {
+    "nome": "Seis de Espadas",
+    "significado": "Transição, mudança, viagem e superação. Indica movimento para situações melhores.",
+    "imagem": "assets/tarot/Swords06.jpg"
+  },
+  {
+    "nome": "Sete de Espadas",
+    "significado": "Engano, estratégia, furtividade e esperteza. Representa necessidade de cautela.",
+    "imagem": "assets/tarot/Swords07.jpg"
+  },
+  {
+    "nome": "Oito de Espadas",
+    "significado": "Restrição, medo, limitação e bloqueios mentais. Indica sensação de aprisionamento.",
+    "imagem": "assets/tarot/Swords08.jpg"
+  },
+  {
+    "nome": "Nove de Espadas",
+    "significado": "Ansiedade, preocupação, insônia e culpa. Representa sofrimento mental.",
+    "imagem": "assets/tarot/Swords09.jpg"
+  },
+  {
+    "nome": "Dez de Espadas",
+    "significado": "Fim doloroso, traição, derrota e renovação. Indica encerramento de ciclos difíceis.",
+    "imagem": "assets/tarot/Swords10.jpg"
+  },
+  {
+    "nome": "Pajem de Espadas",
+    "significado": "Curiosidade, vigilância, comunicação e aprendizado. Representa novas ideias.",
+    "imagem": "assets/tarot/Swords11.jpg"
+  },
+  {
+    "nome": "Cavaleiro de Espadas",
+    "significado": "Determinação, ação rápida, coragem e impetuosidade. Indica busca por justiça.",
+    "imagem": "assets/tarot/Swords12.jpg"
+  },
+  {
+    "nome": "Rainha de Espadas",
+    "significado": "Independência, clareza, honestidade e discernimento. Representa inteligência e objetividade.",
+    "imagem": "assets/tarot/Swords13.jpg"
+  },
+  {
+    "nome": "Rei de Espadas",
+    "significado": "Autoridade, lógica, justiça e liderança intelectual. Indica decisões racionais.",
+    "imagem": "assets/tarot/Swords14.jpg"
+  },
+  {
+    "nome": "Ás de Ouros",
+    "significado": "Novas oportunidades, prosperidade, estabilidade e crescimento material. Representa início de projetos.",
+    "imagem": "assets/tarot/pents01.jpg"
+  },
+  {
+    "nome": "Dois de Ouros",
+    "significado": "Equilíbrio, adaptação, flexibilidade e administração de recursos. Indica necessidade de organização.",
+    "imagem": "assets/tarot/Pents02.jpg"
+  },
+  {
+    "nome": "Três de Ouros",
+    "significado": "Colaboração, trabalho em equipe, aprendizado e reconhecimento. Representa progresso profissional.",
+    "imagem": "assets/tarot/Pents03.jpg"
+  },
+  {
+    "nome": "Quatro de Ouros",
+    "significado": "Apego, segurança, controle e estabilidade financeira. Indica necessidade de desapego.",
+    "imagem": "assets/tarot/Pents04.jpg"
+  },
+  {
+    "nome": "Cinco de Ouros",
+    "significado": "Perdas, dificuldades, exclusão e necessidade de apoio. Representa desafios materiais.",
+    "imagem": "assets/tarot/Pents05.jpg"
+  },
+  {
+    "nome": "Seis de Ouros",
+    "significado": "Generosidade, ajuda, equilíbrio e justiça. Indica troca e apoio mútuo.",
+    "imagem": "assets/tarot/Pents06.jpg"
+  },
+  {
+    "nome": "Sete de Ouros",
+    "significado": "Paciência, avaliação, espera e colheita. Representa resultados de esforços.",
+    "imagem": "assets/tarot/Pents07.jpg"
+  },
+  {
+    "nome": "Oito de Ouros",
+    "significado": "Dedicação, trabalho, aperfeiçoamento e aprendizado. Indica foco em habilidades.",
+    "imagem": "assets/tarot/Pents08.jpg"
+  },
+  {
+    "nome": "Nove de Ouros",
+    "significado": "Independência, realização, luxo e segurança. Representa conquistas materiais.",
+    "imagem": "assets/tarot/Pents09.jpg"
+  },
+  {
+    "nome": "Dez de Ouros",
+    "significado": "Estabilidade, legado, família e prosperidade. Indica segurança e tradição.",
+    "imagem": "assets/tarot/Pents10.jpg"
+  },
+  {
+    "nome": "Pajem de Ouros",
+    "significado": "Novas oportunidades, estudo, praticidade e crescimento. Representa início de projetos materiais.",
+    "imagem": "assets/tarot/Pents11.jpg"
+  },
+  {
+    "nome": "Cavaleiro de Ouros",
+    "significado": "Trabalho árduo, responsabilidade, persistência e rotina. Indica progresso constante.",
+    "imagem": "assets/tarot/Pents12.jpg"
+  },
+  {
+    "nome": "Rainha de Ouros",
+    "significado": "Cuidado, generosidade, praticidade e prosperidade. Representa apoio e estabilidade.",
+    "imagem": "assets/tarot/Pents13.jpg"
+  },
+  {
+    "nome": "Rei de Ouros",
+    "significado": "Abundância, liderança, segurança e sucesso material. Indica domínio sobre recursos.",
+    "imagem": "assets/tarot/Pents14.jpg"
+  }
+]
